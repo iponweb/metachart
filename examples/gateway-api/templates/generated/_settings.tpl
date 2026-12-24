@@ -28,9 +28,17 @@ referencegrants:
   apiVersion: gateway.networking.k8s.io/v1
   kindCamelCase: ReferenceGrant
   preprocess: false
+tcproutes:
+  apiVersion: gateway.networking.k8s.io/v1
+  kindCamelCase: TCPRoute
+  preprocess: false
 tlsroutes:
   apiVersion: gateway.networking.k8s.io/v1
   kindCamelCase: TLSRoute
+  preprocess: false
+udproutes:
+  apiVersion: gateway.networking.k8s.io/v1
+  kindCamelCase: UDPRoute
   preprocess: false
 {{- end }}
 

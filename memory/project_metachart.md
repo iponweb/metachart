@@ -25,8 +25,8 @@ Rule: prefix `metachart.api.` to the source definition key from the definitions 
 
 ## Examples
 
-- `examples/demo/` — minimal: Deployment + Service + ConfigMap via autodiscover (k8s v1.35.3)
-- `examples/gateway-api/` — gateway-api CRDs via autodiscover (v1.5.1)
+- `examples/demo/` — minimal: Deployment + Service + ConfigMap via autodiscover (k8s v1.37.3)
+- `examples/gateway-api/` — gateway-api CRDs via autodiscover (v1.7.0)
 
 ## Documentation
 

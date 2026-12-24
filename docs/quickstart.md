@@ -29,7 +29,7 @@ Add required schema definitions to the `config/schema.yaml` file:
     properties: *defaultProperties
 
 definitions:
-  - https://raw.githubusercontent.com/iponweb/schemas/main/json-schemas/external-secrets/v0.6.1-strict/_definitions.json
+  - https://raw.githubusercontent.com/iponweb/schemas/main/schemas/external-secrets/external-secrets/v2.15.0/json-schema/source/_definitions.json
 
 rules:
   #: Common

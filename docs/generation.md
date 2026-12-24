@@ -65,7 +65,7 @@ If an `AutodiscoverSource` has a non-empty `version` field, the strings
 a single version in one place:
 
 ```yaml
-version: "v1.35.3"
+version: "v1.37.3"
 discovery: "https://…/{{ .version }}/discovery/apis.json"
 definitions: "https://…/{{ .version }}/json-schema/source/_definitions.json"
 ```
@@ -251,7 +251,7 @@ After both passes:
   definitions:
 
   ```yaml
-  - version: "v1.35.3"
+  - version: "v1.37.3"
     definitionsLast: true
     discovery: "https://…/discovery/apis.json"
     definitions: "https://…/json-schema/source/_definitions.json"

@@ -18,7 +18,7 @@ package helpers
 
 import (
 	"fmt"
-	"gitlab.com/gitlab-org/api/client-go"
+	"gitlab.com/gitlab-org/api/client-go/v3"
 	"io"
 	"net/http"
 	"net/url"

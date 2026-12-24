@@ -1,4 +1,4 @@
-FROM golang:1.26-alpine as builder
+FROM golang:1.27-alpine as builder
 
 RUN set -x \
     && apk add --no-cache git make curl
@@ -11,7 +11,7 @@ ARG CI_USER
 ARG CI_TOKEN
 
 ARG UPX_COMPRESSION="yes"
-ARG UPX_VERSION="3.96"
+ARG UPX_VERSION="5.3.1"
 RUN set -x \
   && if [ "$(uname -m)" = "aarch64" ]; then \
     export UPX_ARCH="arm64"; \
