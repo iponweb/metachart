@@ -167,7 +167,7 @@ type ResourceSelector struct {
 // Discovery and Definitions URL strings before they are fetched, making it
 // easy to pin or bump a version in one place:
 //
-//	version: "v1.5.1"
+//	version: "v1.7.0"
 //	discovery: "https://…/{{ .version }}/discovery/apis.json"
 //	definitions: "https://…/{{ .version }}/json-schema/source/_definitions.json"
 type AutodiscoverSource struct {

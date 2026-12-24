@@ -63,7 +63,7 @@ docs/
   values.md                 # values file reference
 examples/
   demo/                     # minimal working example (Deployment + Service + ConfigMap)
-  gateway-api/              # gateway-api CRDs via autodiscover (v1.5.1)
+  gateway-api/              # gateway-api CRDs via autodiscover (v1.7.0)
 ```
 
 ## Key Design Concepts
@@ -132,7 +132,7 @@ Supports fetching JSON Schema from: `http://`, `https://`, `file://`, `gitlab-ap
 |---------|---------|
 | `github.com/spf13/cobra` | CLI framework |
 | `github.com/spf13/pflag` | Flag parsing |
-| `gitlab.com/gitlab-org/api/client-go` | GitLab API client (successor of the deprecated `github.com/xanzy/go-gitlab`) |
+| `gitlab.com/gitlab-org/api/client-go/v3` | GitLab API client (successor of the deprecated `github.com/xanzy/go-gitlab`) |
 | `github.com/barkimedes/go-deepcopy` | Deep copy for defaults merging |
 | `sigs.k8s.io/yaml` | YAML marshaling |
 
@@ -149,7 +149,7 @@ Supports fetching JSON Schema from: `http://`, `https://`, `file://`, `gitlab-ap
 | Chart | Description |
 |-------|-------------|
 | `examples/demo/` | Minimal working example: Deployment + Service + ConfigMap via autodiscover |
-| `examples/gateway-api/` | Gateway API CRDs via autodiscover (v1.5.1) |
+| `examples/gateway-api/` | Gateway API CRDs via autodiscover (v1.7.0) |
 
 ```bash
 helm template -f examples/demo/values.example.yaml examples/demo/

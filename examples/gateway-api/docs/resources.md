@@ -13,4 +13,6 @@ A set of resources supported by the chart
 | httproutes   | HTTPRoute | - |
 | listenersets   | ListenerSet | - |
 | referencegrants   | ReferenceGrant | - |
+| tcproutes   | TCPRoute | - |
 | tlsroutes   | TLSRoute | - |
+| udproutes   | UDPRoute | - |

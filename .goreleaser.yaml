@@ -24,6 +24,8 @@ builds:
       - amd64
       - arm64
     main: ./cmd/
+    ldflags:
+      - -s -w -X main.appVersion={{ .Version }}
 
 archives:
   - formats: ['tar.gz']
@@ -50,7 +52,7 @@ changelog:
     exclude:
       - '^docs:'
       - '^test:'
-brews:
+homebrew_casks:
   - name: metachart
 
     repository:
@@ -58,16 +60,22 @@ brews:
       name: homebrew-tap
       branch: main
 
-    directory: Formula
     homepage: https://github.com/iponweb/metachart
+    description: Generate Helm Charts from Kubernetes resources JSON Schema
 
-    install: |
-      bin.install "metachart"
-      # Install bash completion
-      output = Utils.safe_popen_read(bin/"metachart", "completion", "bash")
-      (bash_completion/"metachart").write output
-      # Install zsh completion
-      output = Utils.safe_popen_read(bin/"metachart", "completion", "zsh")
-      (zsh_completion/"_metachart").write output
-    test: |
-      system "#{bin}/metachart version"
+    generate_completions_from_executable:
+      args:
+        - completion
+      shell_parameter_format: arg
+      shells:
+        - bash
+        - zsh
+
+    hooks:
+      pre:
+        # The binary is not signed or notarized: drop the quarantine flag before
+        # it is executed to generate the completions.
+        install_steps: |
+          on_macos do
+            run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{ .StagedPath }}/metachart"]
+          end

@@ -18,7 +18,7 @@ spec:
           checksums: metachart.interface.checksums
 
   autodiscover:
-    - version: "v1.5.1"
+    - version: "v1.7.0"
       discovery: "https://raw.githubusercontent.com/iponweb/schemas/refs/heads/main/schemas/kubernetes-sigs/gateway-api/{{ .version }}/discovery/apis.json"
       definitions: "https://raw.githubusercontent.com/iponweb/schemas/refs/heads/main/schemas/kubernetes-sigs/gateway-api/{{ .version }}/json-schema/source/_definitions.json"
       #: Include only stable v1 resources

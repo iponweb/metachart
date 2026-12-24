@@ -39,7 +39,7 @@ spec:
     #: definitionsLast: CRD bundles often embed stale copies of core Kubernetes
     #: types (e.g. ObjectMeta, PodSpec). Setting definitionsLast ensures the
     #: authoritative Kubernetes definitions overwrite those copies.
-    - version: "v1.35.3"
+    - version: "v1.37.3"
       definitionsLast: true
       discovery: "https://raw.githubusercontent.com/iponweb/schemas/refs/heads/main/schemas/kubernetes/kubernetes/{{ .version }}/discovery/apis.json"
       definitions: "https://raw.githubusercontent.com/iponweb/schemas/refs/heads/main/schemas/kubernetes/kubernetes/{{ .version }}/json-schema/source/_definitions.json"
@@ -56,7 +56,7 @@ spec:
     #: Core API group (v1) — served at /api/v1, not included in apis.json
     #: definitionsLast: same _definitions.json as above; deduplicated, flag
     #: kept here for clarity.
-    - version: "v1.35.3"
+    - version: "v1.37.3"
       definitionsLast: true
       discovery: "https://raw.githubusercontent.com/iponweb/schemas/refs/heads/main/schemas/kubernetes/kubernetes/{{ .version }}/discovery/api__v1.json"
       definitions: "https://raw.githubusercontent.com/iponweb/schemas/refs/heads/main/schemas/kubernetes/kubernetes/{{ .version }}/json-schema/source/_definitions.json"
